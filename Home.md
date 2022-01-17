@@ -1,0 +1,1 @@
+https://kyokutor.github.io/Notes/#/
